@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OpsMind — business workflow automation"><title>OpsMind AI | Operations Workspace</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<div id="login" class="login-layout hidden">
+  <section class="login-promo"><div class="brand"><span class="brandmark">O</span> OpsMind<span class="brand-ai">AI</span></div><div class="promo-content"><div class="eyebrow">OPERATIONS, CONNECTED</div><h1>Turn complex work<br>into clear progress.</h1><p>Manage tasks, automate workflows and make better operational decisions from one workspace.</p><div class="promo-board"><div><span class="pulse"></span>Workflow execution <b>Active</b></div><div><span>✓</span> Approval routing <b>Ready</b></div><div><span>↗</span> Operations insights <b>Live</b></div></div></div><small>OpsMind · Business operations workspace</small></section>
+  <section class="login-side"><form id="login-form" class="login-card"><div class="mobile-brand brand"><span class="brandmark">O</span> OpsMind AI</div><h1>Welcome back</h1><p>Sign in to your workspace.</p><label>Email address<input type="email" name="email" placeholder="name@company.com" required autocomplete="username"></label><label>Password<input type="password" name="password" placeholder="Enter your password" required autocomplete="current-password"></label><button class="primary full" type="submit">Sign in <span>→</span></button><div id="login-error" role="alert"></div><div class="demo"><strong>Try a demo account</strong><div class="demo-buttons"><button type="button" data-demo="admin">Administrator</button><button type="button" data-demo="manager">Manager</button><button type="button" data-demo="employee">Employee</button></div><small>For local demonstration only. Change demo passwords before sharing.</small></div></form></section>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="brandmark">O</span><span>OpsMind<span class="brand-ai">AI</span></span></div>
+    <div class="workspace"><div class="workspace-icon">AG</div><div><strong>Operations HQ</strong><small>Business workspace</small></div><span class="workspace-arrow">⌄</span></div>
+    <nav id="nav"></nav>
+    <div class="side-bottom"><button id="theme-btn" class="side-action"><span>◐</span> Appearance</button><button id="logout" class="side-action"><span>↪</span> Sign out</button><div class="side-user"><div id="side-avatar" class="avatar">AG</div><div><strong id="side-name"></strong><small id="side-role"></small></div></div></div>
+  </aside>
+  <div class="overlay hidden" id="overlay"></div>
+  <main class="main">
+    <header class="topbar"><div class="top-left"><button class="icon-btn mobile-toggle" id="menu-btn" aria-label="Menu">☰</button><span>Workspace</span><span class="slash">/</span><strong id="breadcrumb">Overview</strong></div><div class="top-actions"><button id="refresh-btn" class="icon-btn" aria-label="Refresh" title="Refresh">↻</button><button id="notify-btn" class="icon-btn bell" aria-label="Notifications" title="Notifications">♢<span id="unread-dot"></span></button><span class="top-separator"></span><button class="avatar top-avatar" id="profile-btn" aria-label="Account settings"></button></div></header>
+    <div id="content" class="content" aria-live="polite"></div>
+    <footer>OpsMind AI <span>·</span> Operations workspace</footer>
+  </main>
+</div>
+<dialog id="modal"><div class="modal-header"><h2 id="modal-title"></h2><button class="icon-btn" id="close-modal" aria-label="Close">×</button></div><div id="modal-body"></div></dialog>
+<div class="toast hidden" id="toast" role="status"></div>
+<script src="/static/app.js" defer></script>
+</body></html>
